@@ -4,7 +4,7 @@
 
 Two custom engines that work in any number of spatial dimensions, plus the showcases and games built on top of them:
 
-- **ReND** (rendering, n-D): generalized from **Franklin**, a real-time renderer that shows what a 4D creature's 3D retina would see, a volume viewed as fog from inside, instead of the usual wireframe slices.
+- **ReND** (rendering, n-D): generalized from **Franklin**, a real-time renderer that shows what a 4D creature's 3D retina would see, a volume viewed as fog from inside, instead of the usual wireframe projections. The original 4D renderer is open source as [Franklin](https://github.com/ChaseAdamson/Franklin) (an earlier version).
 - **PheND** (physics, n-D): rigid bodies, finite-element fracture, fluids, general relativity and quantum mechanics, written once for any dimension N and tested in 2D, 3D, 4D and 5D.
 
 ![Franklin](media/franklin.jpg)
